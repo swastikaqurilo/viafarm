@@ -87,7 +87,7 @@ export default function Footer() {
         <div>
           <h3 className="text-2xl font-bold uppercase">Contact</h3>
           <div className="mt-8 space-y-4 text-md">
-            <p>kawshaldas@gmail.com</p>
+            <p>viafarmcare@gmail.com</p>
             <p>+91 9895776556</p>
           </div>
 

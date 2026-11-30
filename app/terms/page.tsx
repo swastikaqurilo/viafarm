@@ -243,10 +243,10 @@ export default function TermsAndConditions() {
                 <li>
                   📧{" "}
                   <a
-                    href="mailto:kawshaldas@gmail.com"
+                    href="mailto:viafarmcare@gmail.com"
                     className="text-[#5b9e1b] font-semibold hover:underline"
                   >
-                    kawshaldas@gmail.com
+                    viafarmcare@gmail.com
                   </a>
                 </li>
                 <li>📞 +91 9895776556</li>

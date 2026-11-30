@@ -57,7 +57,7 @@ export default function ContactPage() {
                 <Mail className="text-[#5b9e1b] w-8 h-8" />
 
                 <p className="text-3xl text-black font-medium">
-                  kawshaldas@gmail.com
+                  viafarmcare@gmail.com
                 </p>
               </div>
 

@@ -181,7 +181,7 @@ export default function PrivacyPolicyPage() {
                 <div className="bg-[#F0FDF4] p-6 md:p-8 rounded-xl border border-[#004B1F]/10 inline-block">
                   <p className="font-bold text-gray-900 text-xl mb-3">ViaFarm Support</p>
                   <p className="text-lg text-gray-600 mb-2">
-                    Email: <a href="mailto:kawshaldas@gmail.com" className="text-[#004B1F] underline font-medium hover:text-[#003816]">kawshaldas@gmail.com</a>
+                    Email: <a href="mailto:viafarmcare@gmail.com" className="text-[#004B1F] underline font-medium hover:text-[#003816]">viafarmcare@gmail.com</a>
                   </p>
                   <p className="text-lg text-gray-600 max-w-lg leading-relaxed">
                     Address: Flat No. 087, 180, White Building, Sukalwada, Korgao, Pernem, North Goa, Goa-403512
