@@ -47,7 +47,7 @@ export default function ContactPage() {
                 <Phone className="text-[#5b9e1b] w-8 h-8" />
 
                 <p className="text-3xl text-black font-medium">
-                  +91 2232435345
+                  +91 9895776556
                 </p>
               </div>
 
@@ -57,17 +57,15 @@ export default function ContactPage() {
                 <Mail className="text-[#5b9e1b] w-8 h-8" />
 
                 <p className="text-3xl text-black font-medium">
-                  xyz@gmail.com
+                  kawshaldas@gmail.com
                 </p>
               </div>
 
               {/* LOCATION */}
-              <div className="flex items-center gap-6">
-
-                <MapPin className="text-[#5b9e1b] w-8 h-8" />
-
-                <p className="text-3xl text-black font-medium">
-                  xyz
+              <div className="flex items-start gap-6">
+                <MapPin className="text-[#5b9e1b] w-8 h-8 flex-shrink-0 mt-1" />
+                <p className="text-2xl text-black font-medium leading-snug">
+                  Flat No. 087, 180, White Building, Sukalwada , Korgao, Pernem, North Goa, Goa-403512
                 </p>
               </div>
 
@@ -77,7 +75,7 @@ export default function ContactPage() {
                 <Clock className="text-[#5b9e1b] w-8 h-8" />
 
                 <p className="text-3xl text-black font-medium">
-                  xyz
+                  9 am to 6 pm
                 </p>
               </div>
 

@@ -12,8 +12,8 @@ export default function About() {
       </h2>
 
       <p className="mt-6 text-gray-600 max-w-2xl mx-auto">
-We aim to empower local vendors by giving them a platform to reach more customers
- and make fresh produce accessible to everyone      </p>
+        We aim to empower local vendors by giving them a platform to reach more customers
+        and make fresh produce accessible to everyone      </p>
     </section>
   );
 }

@@ -5,7 +5,9 @@ import About from './components/About';
 import Benefits from './components/Benefits';
 import HowItWorks from './components/HowItWorks';
 import Merits from './components/Merits';
+import DeleteAccount from './deleteAccount/page';
 import Footer from './Footer';
+import { Delete } from 'lucide-react';
 
 const page = () => {
   return (
@@ -17,6 +19,7 @@ const page = () => {
 <Benefits />
 <HowItWorks />
 <Merits />
+{/* <DeleteAccount /> */}
 {/* <Footer /> */}
 
 

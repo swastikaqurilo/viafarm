@@ -4,17 +4,15 @@ import {
   FaLinkedinIn,
 } from "react-icons/fa";
 import Image from "next/image";
+import Link from "next/link"; 
 
 export default function Footer() {
   return (
     <footer className="bg-[#004b1f] text-white px-12 py-16">
-
-      <div className="grid grid-cols-4 gap-16">
-
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16">
+        
         {/* LOGO SECTION */}
         <div>
-
-          {/* LOGO */}
           <div className="w-28 h-28 bg-white flex items-center justify-center">
             <Image
               src="/viefarma.png"
@@ -23,8 +21,6 @@ export default function Footer() {
               height={80}
             />
           </div>
-
-          {/* TEXT */}
           <p className="mt-6 text-md leading-9 tracking-widest max-w-[260px]">
             Connecting local vendors with everyday customer
           </p>
@@ -32,84 +28,66 @@ export default function Footer() {
 
         {/* QUICK LINKS */}
         <div>
-          <h3 className="text-2xl font-bold uppercase">
-            Quick Links
-          </h3>
-
+          <h3 className="text-2xl font-bold uppercase">Quick Links</h3>
           <ul className="mt-8 space-y-4 text-md">
-            <li className="hover:text-[#9ad35d] cursor-pointer">
-              Home
+            <li className="hover:text-[#9ad35d] cursor-pointer transition-colors">
+              <Link href="/">Home</Link>
             </li>
-
-            <li className="hover:text-[#9ad35d] cursor-pointer">
-              About
+            <li className="hover:text-[#9ad35d] cursor-pointer transition-colors">
+              <Link href="/about">About</Link>
             </li>
-
-            <li className="hover:text-[#9ad35d] cursor-pointer">
-              How it works
+            <li className="hover:text-[#9ad35d] cursor-pointer transition-colors">
+              <Link href="/how-it-works">How it works</Link>
             </li>
-
-            <li className="hover:text-[#9ad35d] cursor-pointer">
-              Contact
+            <li className="hover:text-[#9ad35d] cursor-pointer transition-colors">
+              <Link href="/contact">Contact</Link>
             </li>
           </ul>
         </div>
 
         {/* LEGAL */}
         <div>
-          <h3 className="text-2xl font-bold uppercase">
-            Legal
-          </h3>
-
+          <h3 className="text-2xl font-bold uppercase">Legal</h3>
           <ul className="mt-8 space-y-4 text-md">
-            <li className="hover:text-[#9ad35d] cursor-pointer">
-              Privacy Policy
+            <li className="hover:text-[#9ad35d] cursor-pointer transition-colors">
+              <Link href="/privacypolicy">Privacy Policy</Link>
             </li>
-
-            <li className="hover:text-[#9ad35d] cursor-pointer">
-              Terms & Condition
+            <li className="hover:text-[#9ad35d] cursor-pointer transition-colors">
+              <Link href="/terms">Terms & Condition</Link>
             </li>
-
-            <li className="hover:text-[#9ad35d] cursor-pointer">
-              Refund Policy
+            <li className="hover:text-[#9ad35d] cursor-pointer transition-colors">
+              <Link href="/refund-policy">Refund Policy</Link>
             </li>
-
-            <li className="hover:text-[#9ad35d] cursor-pointer">
-              Cookie Policy
+            <li className="hover:text-[#9ad35d] cursor-pointer transition-colors">
+              <Link href="/cookie-policy">Cookie Policy</Link>
+            </li>
+            <li className="hover:text-[#9ad35d] cursor-pointer transition-colors">
+              {/* 2. Linked to the section on your page OR a new page */}
+              <Link href="/deleteAccount">Delete My Account</Link>
             </li>
           </ul>
         </div>
 
         {/* CONTACT */}
         <div>
-          <h3 className="text-2xl font-bold uppercase">
-            Contact
-          </h3>
-
+          <h3 className="text-2xl font-bold uppercase">Contact</h3>
           <div className="mt-8 space-y-4 text-md">
-            <p>xyz@gmail.com</p>
-            <p>+91 2344555555</p>
+            <p>kawshaldas@gmail.com</p>
+            <p>+91 9895776556</p>
           </div>
 
           {/* SOCIAL ICONS */}
-       <div className="flex items-center gap-5 mt-8">
-
-  {/* FACEBOOK */}
-  <div className="w-14 h-14 rounded-full border-2 border-white flex items-center justify-center cursor-pointer hover:bg-white hover:text-[#004b1f] transition">
-    <FaFacebookF size={22} />
-  </div>
-
-  {/* INSTAGRAM */}
-  <div className="w-14 h-14 rounded-full border-2 border-white flex items-center justify-center cursor-pointer hover:bg-white hover:text-[#004b1f] transition">
-    <FaInstagram size={22} />
-  </div>
-
-  {/* LINKEDIN */}
-  <div className="w-14 h-14 rounded-full border-2 border-white flex items-center justify-center cursor-pointer hover:bg-white hover:text-[#004b1f] transition">
-    <FaLinkedinIn size={22} />
-  </div>
-
-</div>
+          <div className="flex items-center gap-5 mt-8">
+            <Link href="https://facebook.com" target="_blank" className="w-14 h-14 rounded-full border-2 border-white flex items-center justify-center cursor-pointer hover:bg-white hover:text-[#004b1f] transition">
+              <FaFacebookF size={22} />
+            </Link>
+            <Link href="https://instagram.com" target="_blank" className="w-14 h-14 rounded-full border-2 border-white flex items-center justify-center cursor-pointer hover:bg-white hover:text-[#004b1f] transition">
+              <FaInstagram size={22} />
+            </Link>
+            <Link href="https://linkedin.com" target="_blank" className="w-14 h-14 rounded-full border-2 border-white flex items-center justify-center cursor-pointer hover:bg-white hover:text-[#004b1f] transition">
+              <FaLinkedinIn size={22} />
+            </Link>
+          </div>
         </div>
 
       </div>
