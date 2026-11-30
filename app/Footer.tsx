@@ -1,12 +1,25 @@
+"use client";
+import { usePathname } from "next/navigation";
+import type { MouseEvent } from "react"; // 👈 added
 import {
   FaFacebookF,
   FaInstagram,
   FaLinkedinIn,
 } from "react-icons/fa";
 import Image from "next/image";
-import Link from "next/link"; 
+import Link from "next/link";
 
 export default function Footer() {
+  const pathname = usePathname();
+
+  const handleHowItWorks = (e: MouseEvent<HTMLAnchorElement>) => {
+    if (pathname === "/") {
+      e.preventDefault();
+      document
+        .getElementById("how-it-works")
+        ?.scrollIntoView({ behavior: "smooth" });
+    }
+  }
   return (
     <footer className="bg-[#004b1f] text-white px-12 py-16">
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16">
@@ -37,7 +50,9 @@ export default function Footer() {
               <Link href="/about">About</Link>
             </li>
             <li className="hover:text-[#9ad35d] cursor-pointer transition-colors">
-              <Link href="/how-it-works">How it works</Link>
+              <Link href="/#how-it-works" onClick={handleHowItWorks}>
+                How it works
+              </Link>
             </li>
             <li className="hover:text-[#9ad35d] cursor-pointer transition-colors">
               <Link href="/contact">Contact</Link>
@@ -55,12 +70,12 @@ export default function Footer() {
             <li className="hover:text-[#9ad35d] cursor-pointer transition-colors">
               <Link href="/terms">Terms & Condition</Link>
             </li>
-            <li className="hover:text-[#9ad35d] cursor-pointer transition-colors">
+            {/* <li className="hover:text-[#9ad35d] cursor-pointer transition-colors">
               <Link href="/refund-policy">Refund Policy</Link>
             </li>
             <li className="hover:text-[#9ad35d] cursor-pointer transition-colors">
               <Link href="/cookie-policy">Cookie Policy</Link>
-            </li>
+            </li> */}
             <li className="hover:text-[#9ad35d] cursor-pointer transition-colors">
               {/* 2. Linked to the section on your page OR a new page */}
               <Link href="/deleteAccount">Delete My Account</Link>

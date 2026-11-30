@@ -7,8 +7,7 @@ import {
 
 export default function HowItWorks() {
   return (
-    <section className="bg-[#f5f8ed] py-16 px-10">
-
+      <section id="how-it-works" className="bg-[#f5f8ed] py-16 px-10 scroll-mt-20">
       {/* TOP TEXT */}
       <div className="text-center">
         <p className="text-[#5b9e1b] font-semibold uppercase tracking-wider text-sm">
