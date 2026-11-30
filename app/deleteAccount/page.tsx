@@ -67,7 +67,7 @@ export default function DeleteAccountPage() {
     setErrorMsg('');
 
     try {
-      const response = await fetch('https://sltwdpp8-5000.inc1.devtunnels.ms/api/account-deletion/request', {
+      const response = await fetch('https://api.viafarm.in/api/account-deletion/request', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
