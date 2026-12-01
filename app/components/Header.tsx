@@ -10,7 +10,7 @@ export default function Header() {
         <Link href="/">
           <Image
             src="/viefarma.png"
-            alt="ViaFarma Logo"
+            alt="Viafarm Logo"
             width={60}
             height={60}
           />

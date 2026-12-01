@@ -27,7 +27,7 @@ export default function TermsAndConditions() {
 
           <p className="text-gray-300 mt-4 max-w-2xl leading-7">
             Please read these Terms &amp; Conditions carefully before using
-            Viafarma. By accessing or using our platform, you agree to be bound
+            Viafarm. By accessing or using our platform, you agree to be bound
             by these terms.
           </p>
 
@@ -47,7 +47,7 @@ export default function TermsAndConditions() {
               </h2>
               <p>
                 By creating an account, browsing, or placing an order on
-                Viafarma, you confirm that you are at least 18 years of age (or
+                Viafarm, you confirm that you are at least 18 years of age (or
                 have parental consent) and that you accept these Terms &amp;
                 Conditions in full. If you do not agree, please discontinue use
                 of the platform.
@@ -56,10 +56,10 @@ export default function TermsAndConditions() {
 
             <div>
               <h2 className="text-2xl font-bold text-black mb-3">
-                2. About Viafarma
+                2. About Viafarm
               </h2>
               <p>
-                Viafarma is a marketplace that connects local vendors of fresh
+                Viafarm is a marketplace that connects local vendors of fresh
                 produce with everyday customers. We do not grow, pack, or
                 directly sell the products listed — those transactions are
                 between you and the respective vendor. We facilitate discovery,
@@ -108,7 +108,7 @@ export default function TermsAndConditions() {
                   within the stated timelines.
                 </li>
                 <li>
-                  Viafarma may charge a service or commission fee, which will be
+                  Viafarm may charge a service or commission fee, which will be
                   disclosed to vendors before listing.
                 </li>
               </ul>
@@ -179,7 +179,7 @@ export default function TermsAndConditions() {
                   Attempt to reverse-engineer, scrape, or disrupt the platform.
                 </li>
                 <li>
-                  Impersonate another person, vendor, or Viafarma staff.
+                  Impersonate another person, vendor, or Viafarm staff.
                 </li>
               </ul>
             </div>
@@ -189,7 +189,7 @@ export default function TermsAndConditions() {
                 9. Intellectual Property
               </h2>
               <p>
-                All content on Viafarma — including the logo, text, graphics,
+                All content on Viafarm — including the logo, text, graphics,
                 and software — is owned by or licensed to us and may not be
                 copied, modified, or distributed without prior written consent.
               </p>
@@ -200,7 +200,7 @@ export default function TermsAndConditions() {
                 10. Limitation of Liability
               </h2>
               <p>
-                To the fullest extent permitted by law, Viafarma is not liable
+                To the fullest extent permitted by law, Viafarm is not liable
                 for indirect, incidental, or consequential damages arising from
                 your use of the platform, including losses caused by vendor
                 conduct, delivery delays, or product quality. Our total

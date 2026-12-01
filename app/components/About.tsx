@@ -4,7 +4,7 @@ export default function About() {
   return (
     <section className="py-20 px-10 text-center bg-white">
       <p className="text-green-600 font-semibold">
-        ABOUT VIAFARMA
+        ABOUT Viafarm
       </p>
 
       <h2 className="text-4xl font-bold text-black mt-4">
